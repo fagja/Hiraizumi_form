@@ -1,5 +1,7 @@
 # 平泉町アンケートフォーム
 
+A PHP and MariaDB prototype for a community survey in Hiraizumi, Japan. It asks how residents get local news and which public information channels they use. The form displays responses on submission without storing them.
+
 2022年に PHP で制作した、自治体からの情報の受け取り方を尋ねるアンケートの試作版です。回答者の年代・居住区・職業などを選び、普段利用する情報源や行政の広報媒体について回答できます。設問の一部には他自治体のサンプル文言が残っています。
 
 **現在の実装範囲**
