@@ -3,5 +3,5 @@ CREATE TABLE IF NOT EXISTS personalInfos (
     sex VARCHAR(50),
     age VARCHAR(50) NOT NULL,
     place VARCHAR(50) NOT NULL,
-    job VARCHAR(50) NOT NULL,
+    job VARCHAR(50) NOT NULL
 );

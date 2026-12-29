@@ -13,7 +13,8 @@ function connect_db()
             PDO::ERRMODE_EXCEPTION]
         );
     } catch (PDOException $e) {
-        echo $e->getMessage();
+        http_response_code(500);
+        echo "データベースに接続できません。接続設定を確認してください。";
         exit;
     }
 }

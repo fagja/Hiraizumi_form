@@ -11,6 +11,7 @@ try {
     echo 'セットアップが完了しました';
 
 } catch (PDOException $e) {
-    echo $e->getMessage();
+    http_response_code(500);
+    echo "テーブルを作成できませんでした。";
     exit;
 }
