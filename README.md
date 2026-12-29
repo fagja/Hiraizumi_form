@@ -1,8 +1,8 @@
 # 平泉町アンケートフォーム
 
-A PHP and MariaDB prototype for a community survey in Hiraizumi, Japan. It asks how residents get local news and which public information channels they use. The form displays responses on submission without storing them.
+Our team interviewed staff at the Hiraizumi town office in Iwate, Japan, about reaching residents and visitors. We built this PHP and MariaDB survey prototype to ask residents where they get local news and which channels they use. It displays responses without storing them.
 
-2022年に PHP で制作した、自治体からの情報の受け取り方を尋ねるアンケートの試作版です。回答者の年代・居住区・職業などを選び、普段利用する情報源や行政の広報媒体について回答できます。設問の一部には他自治体のサンプル文言が残っています。
+2022年に岩手県平泉町の役場へ自分たちから連絡し、情報発信の課題について担当者に伺いました。その取り組みの一環として、住民が普段どこで地域の情報を得ているかを尋ねるアンケートを試作しました。回答者の年代・居住区・職業などを選び、普段利用する情報源や行政の広報媒体について回答できます。設問の一部には他自治体のサンプル文言が残っています。
 
 **現在の実装範囲**
 [メイン画面](server/index.php) でラジオボタンとチェックボックスの回答を受け取り、送信後に同じページで選択内容を表示します。MariaDB に接続しますが、回答の保存・集計は未実装です。動作確認には架空の情報を使ってください。
@@ -41,3 +41,8 @@ MariaDB の初期化が完了したら [アンケート画面](http://127.0.0.1:
 - [server/common/](server/common/) に PDO の接続設定と共通関数があります。
 - [server/db/sql/db_setup.sql](server/db/sql/db_setup.sql) は回答者属性用のテーブル定義です。画面の確認にテーブル作成は不要です。
 - [docker-compose.yml](docker-compose.yml) で PHP 8.1・Apache と MariaDB 10.7 を起動します。開発当時の構成を使ったローカル検証用です。
+
+## 平泉町プロジェクトの関連作品
+
+- [LINEで町のお知らせや気象情報を届ける](https://github.com/fagja/Hiraizumi_lineapp)
+- [Instagramで観光写真を紹介する](https://github.com/fagja/Hiraizumi_instagram)
